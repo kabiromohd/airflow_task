@@ -73,7 +73,7 @@ Modular Tasks: Extraction, transformation, and load are separate tasks – easie
 
 - Why Catchup=False: Avoids reprocessing historical data automatically
 
-### Clone project
+### Clone project and start Airflow instance
 ```
 git clone https://github.com/kabiromohd/airflow_task.git
 
@@ -81,7 +81,7 @@ cd airflow_task
 
 pip install -r requirements.txt
 
-docker-compose up -d   ====> this starts the airflow instance and create all the necessary folders and file for airflow
+docker-compose up -d
 ```
 
 Open the Airflow UI via ``` localhost:8080``` and trigger the dag for the sentiment task
